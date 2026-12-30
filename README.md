@@ -1,3 +1,3 @@
 # gitLearn
 my info
-my personal infromation
+my personal infromation added
